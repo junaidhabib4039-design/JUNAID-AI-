@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.JunaidAI" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">#040806</item>
+        <item name="android:navigationBarColor">#040806</item>
+        <item name="android:windowBackground">#040806</item>
+    </style>
+</resources>
